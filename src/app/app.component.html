@@ -1,0 +1,15 @@
+<div class="cards-container">
+  <app-card
+    [planType]= "'Simples'"
+    [planPrice]= "100"
+   [cardStyle]= "'orange'"
+   (buttonClicked)="onCardButtonClicked()"
+  ></app-card>
+
+  <app-card
+    [planType]= "'completo'"
+    [planPrice]= "200"
+    [cardStyle]= "'purple'"
+    (buttonClicked)="onCardButtonClicked()"
+  ></app-card>
+</div>
